@@ -1,0 +1,13 @@
+{
+  "name": "3d-maze",
+  "version": "1.0.0",
+  "description": "3D Maze game",
+  "main": "js/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve -l 3000",
+    "test": "node tests/runTests.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
